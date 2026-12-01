@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dance World</title>
+    <title>About Me</title>
 
     <style>
         * {
@@ -15,19 +15,19 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #1a002b, #5c007a, #ff0066);
+            background: linear-gradient(135deg, #141e30, #6a11cb, #ff4b8b);
             color: white;
             text-align: center;
         }
 
         header {
             padding: 25px;
-            background: rgba(0, 0, 0, 0.3);
+            background: rgba(0,0,0,0.3);
         }
 
         header h1 {
-            font-size: 40px;
-            color: #ffcc00;
+            color: #ffdd57;
+            font-size: 35px;
         }
 
         nav {
@@ -37,93 +37,68 @@
         nav a {
             color: white;
             text-decoration: none;
-            margin: 15px;
-            font-size: 18px;
+            margin: 12px;
+            font-size: 17px;
         }
 
-        .hero {
-            padding: 90px 20px;
+        section {
+            padding: 55px 20px;
         }
 
-        .hero h2 {
-            font-size: 45px;
+        .profile {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 5px solid #ffdd57;
+            object-fit: cover;
+            margin: 20px;
+        }
+
+        h2 {
+            color: #ffdd57;
             margin-bottom: 20px;
+            font-size: 30px;
         }
 
-        .hero p {
-            font-size: 20px;
-            margin-bottom: 30px;
-        }
-
-        button {
-            padding: 15px 30px;
-            background: #ffcc00;
-            border: none;
-            border-radius: 30px;
+        p {
             font-size: 18px;
-            cursor: pointer;
-            font-weight: bold;
-        }
-
-        button:hover {
-            background: white;
-            transform: scale(1.1);
-        }
-
-        .dance {
-            padding: 40px 20px;
-            background: rgba(0, 0, 0, 0.2);
-        }
-
-        .dance h2 {
-            font-size: 35px;
-            margin-bottom: 30px;
-        }
-
-        .cards {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
+            line-height: 1.8;
         }
 
         .card {
-            background: white;
-            color: #333;
-            padding: 30px;
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            margin: 12px;
             width: 220px;
             border-radius: 15px;
             transition: 0.3s;
         }
 
         .card:hover {
+            background: #ffdd57;
+            color: #222;
             transform: translateY(-10px);
-            background: #ffcc00;
         }
 
-        .card .emoji {
-            font-size: 55px;
+        button {
+            background: #ffdd57;
+            color: black;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 25px;
+            font-size: 17px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: white;
         }
 
         footer {
+            background: rgba(0,0,0,0.5);
             padding: 25px;
-            background: black;
-            margin-top: 30px;
-        }
-
-        .move {
-            display: inline-block;
-            font-size: 65px;
-            animation: dance 1s infinite alternate;
-        }
-
-        @keyframes dance {
-            from {
-                transform: rotate(-15deg) scale(1);
-            }
-            to {
-                transform: rotate(15deg) scale(1.2);
-            }
         }
     </style>
 </head>
@@ -131,65 +106,77 @@
 <body>
 
     <header>
-        <h1>💃 DANCE WORLD 🕺</h1>
+        <h1>✨ My Personal Website ✨</h1>
 
         <nav>
             <a href="#home">Home</a>
-            <a href="#dance">Dance Styles</a>
+            <a href="#about">About Me</a>
+            <a href="#hobbies">Hobbies</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <section class="hero" id="home">
-        <h2>Feel The Music!</h2>
-        <p>Dance is the hidden language of the soul.</p>
+    <section id="home">
+        <img src="myphoto.jpg" class="profile" alt="My Photo">
 
-        <div class="move">💃 🕺</div>
-        <br><br>
+        <h2>Hello! I'm YOUR NAME 👋</h2>
 
-        <button onclick="showMessage()">
-            Let's Dance!
-        </button>
+        <p>Welcome to my personal website!</p>
+        <p>This is my little world. Let's know more about me!</p>
+
+        <button onclick="welcome()">Click Here ❤️</button>
     </section>
 
-    <section class="dance" id="dance">
-        <h2>Our Dance Styles</h2>
+    <section id="about">
+        <h2>🌸 About Me</h2>
 
-        <div class="cards">
-            <div class="card">
-                <div class="emoji">💃</div>
-                <h3>Classical Dance</h3>
-                <p>Beautiful traditional movements.</p>
-            </div>
+        <p>
+            Hello! My name is YOUR NAME.
+            I am a friendly, creative and happy person.
+            I love learning new things and exploring the world.
+            My dream is to become successful in life.
+        </p>
+    </section>
 
-            <div class="card">
-                <div class="emoji">🕺</div>
-                <h3>Hip Hop</h3>
-                <p>Modern and energetic dance.</p>
-            </div>
+    <section id="hobbies">
+        <h2>💖 My Hobbies</h2>
 
-            <div class="card">
-                <div class="emoji">🎶</div>
-                <h3>Freestyle</h3>
-                <p>Dance with your own creativity.</p>
-            </div>
+        <div class="card">
+            <h3>💃 Dancing</h3>
+            <p>I love dancing!</p>
+        </div>
 
-            <div class="card">
-                <div class="emoji">🔥</div>
-                <h3>Break Dance</h3>
-                <p>Powerful and exciting moves.</p>
-            </div>
+        <div class="card">
+            <h3>🎵 Music</h3>
+            <p>I enjoy listening to music.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Learning</h3>
+            <p>I love learning new skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>✈️ Travelling</h3>
+            <p>I love exploring new places.</p>
         </div>
     </section>
 
-    <footer id="contact">
-        <h2>Keep Dancing! ❤️</h2>
-        <p>© 2026 Dance World | All Rights Reserved</p>
+    <section id="contact">
+        <h2>📩 Contact Me</h2>
+
+        <p>Email: yourname@gmail.com</p>
+        <p>Instagram: @yourusername</p>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ by YOUR NAME</p>
+        <p>© 2026 My Personal Website</p>
     </footer>
 
     <script>
-        function showMessage() {
-            alert("🎉 Let's Dance! Feel the rhythm!");
+        function welcome() {
+            alert("❤️ Thank you for visiting my website!");
         }
     </script>
 
